@@ -21,37 +21,5 @@ Please notice, that **at least one** of `trans` and `mono` fields has to be fill
 * `time` \- date and time when this word was submitted to the database. Generated automatically.
 
 
-## Tags 
-* przynależność do pewnej specyficznej grupy, np.:
- - słów związanych z sakramentami
- - elementów list, np. przykazań
- - dłuższych tekstów, np. modlitw w całości
-* bliżej niezidentyfikowane elementy identyfikacji wewnętrznej
-* metadane (np. oznaczenia braków)
-
-## Necessary methods ##
-OK
-* dodaj słowo do tagu -> połącz słowo i tag
-* wyświetl tagi słowa (brutalne wyszukiwanie po wszystkich tabelach)
-* usuń tag ze słowa -> rozłącz
-OK
-* dodaj słowo do tagu -> połącz
-* wyświetl słowa z danym tagiem
-* usuń tag ze słowa -> rozłącz słowo i tag
-OK: połącz:
-`join(word_list, tag_list):    `
-    `for tag in tag_list:`
-        `for word in word_list:`
-            `tag.add(word)`
-OK: rozłącz:
-```    disjoin(word_list, tag_list):    
-	    for tag in tag_list:    
-		    for word in word_list:    
-			    if tag.has(word):    
-				    tag.remove(word)``` 
-OK				
-napraw: unify(): #bunch of db operations
-	- sprawdza powtarzające się tagi
-	- sprawdza puste tagi
-	- update tablicy tagów
-	- sprawdza, czy ID z tagów istnieją
+## Tags
+To make content of the database more searchable, we introduced a system of tags. Each word in database should be marked with appropriate tags in order to be easily classified by other users. As mentioned before each tag has it's own table, so it may be assigned to multiple words and simultaneously \- given word may have multiple tags. To get more information about how and why use several tags, see "How to deal with tags?" page.
