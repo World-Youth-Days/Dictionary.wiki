@@ -1,8 +1,8 @@
 #Db_Adapter.py#
 This class gets a database connection, then performs queries and table management in a local SQLite3 database file.
 ## Initial notes ##
-By 'word' I mean word id by default    
-By 'tag' I mean tag name without # (<=> name of table in db) by default
+By 'word' I mean word id by default.    
+By 'tag' I mean tag name without # (<=> name of table in db) by default.
 
 
 ##Members##
@@ -14,7 +14,7 @@ Gives reference to db table containing all word in the dictionary.
 **self.tags**    
 Gives reference to table containing all tags names.    
 **self.new_word**    
-Python `dict` containing all necessary column names.    
+Python `dict` containing all necessary column names for a word record.    
 
 
 
