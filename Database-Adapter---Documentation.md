@@ -4,7 +4,23 @@ This class gets a database connection, then performs queries and table managemen
 By 'word' I mean word id by default    
 By 'tag' I mean tag name without # (<=> name of table in db) by default
 
+
+##Members##
+**self.db**    
+Instance of db connection using python `dataset` module. Path to db file should be passed
+in constructor (some default one is defined).    
+**self.words**    
+Gives reference to db table containing all word in the dictionary.    
+**self.tags**    
+Gives reference to table containing all tags names.    
+**self.new_word**    
+Python `dict` containing all necessary column names.    
+
+
+
 ##Methods##
+
+
 ###Manage database, get reference###
 
 **def \_\_init\_\_(self, path_file):**    
@@ -77,6 +93,7 @@ Get id of every word in self.words in a list.
 
 **def get(self, _id):**    
         Quickly get word with given id.    
+
 **def search_with_tags(self, tags):**    
 Returns list of word's ids which match all tags given in the list.    
     
