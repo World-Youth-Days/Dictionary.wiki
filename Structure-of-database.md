@@ -20,6 +20,15 @@ Please notice, that **at least one** of `trans` and `mono` fields has to be fill
 
 * `time` \- date and time when this word was submitted to the database. Generated automatically.
 
+* `id` \- generated automatically, unique identifier in `words` table. Used for precise identification the record.
+
 
 ## Tags
-To make content of the database more searchable, we introduced a system of tags. Each word in database should be marked with appropriate tags in order to be easily classified by other users. As mentioned before each tag has it's own table, so it may be assigned to multiple words and simultaneously \- given word may have multiple tags. To get more information about how and why use several tags, see "How to deal with tags?" page.
+To make content of the database more searchable, we introduced a system of tags. Each word in database should be marked with appropriate tags in order to be easily classified by other users. As mentioned before each tag has it's own table, so it may be assigned to multiple words and simultaneously \- given word may have multiple tags. To get more information about how and why use several tags, see "How to deal with tags?" page.        
+Tag-table consists of three columns:    
+
+* 'id' \- generated automatically
+
+* `word_id` \- value of the `id` field of the word associated with this tag    
+
+* `word_base` \- value of the `base` field of the word associated with this tag. Allows you to easily get some idea on which word are we talking about, without querying the database by id.
