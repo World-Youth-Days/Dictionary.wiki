@@ -1,7 +1,8 @@
-Data-Driven Documents
+Dictionary Wiki
 ===============
 
-- [[Home]] 
-- [[Gallery]] 
-- [[Plugins]] 
-- [[Tutorials]] 
+- [[Home (pl)]]
+- [[Structure of database (en)]] 
+- [[Database Adapter Documentation]]
+- [[Jak dodawać tagi?]]
+- [[See also]] 
