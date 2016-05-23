@@ -66,6 +66,8 @@ Removes all id joined with given tag. Be very careful!
 Remove words with no tags joined as there is no reference for them
  (python-style memory management ;)    
 
+### Manage tags
+
 **def join(self, word_list, tag_list):***
 Adds words from the word_list (or a single word) to all tags
 (possibly just one) from the tag_list, then automatically updates tags.   
@@ -73,6 +75,15 @@ You should treat tag-word relation as a connection, not as belongingness.
 
 **def disjoin(self, word_list, tag_list):**    
 Opposite to join. Removes all tag-word connections, then removes empty tag-tables.    
+
+**def get_tag(self, name):**    
+Returns tag from `tags` (in form of `SortedDict`) with the given name.
+
+**def set_flag(self, name, flag):**    
+Sets the value of the `flag` column in `tags`, using get_tag() to find tag by name.
+
+**def set_readable(self, name):**    
+Sets the value of the `readable` column (name of tag displayed in end-user interface) in `tags`, using get_tag() to find tag by name.
 
 **def update_tags(self):**   
 Updates tags table in db. Pointer under self.tags is still valid.    
