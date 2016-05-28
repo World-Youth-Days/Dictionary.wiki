@@ -6,7 +6,7 @@ Order of columns within this file is free, except tags which must be placed in t
 #### Metadata file: `info-name.txt`    
 Generated automatically using data from submission form. Contains of following lines:  
 1....row delimiter  
-2....column delimiter
+2....column delimiter  
 3....`autor`  
 4....`from` language  
 5....`to` language  
